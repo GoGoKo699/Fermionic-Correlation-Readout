@@ -1,0 +1,20 @@
+# Fermionic Correlation Readout
+
+> Local active-Gaussian circuits for estimating a target list of Majorana bilinears on a line, with a copy tradeoff controlled by maximum target degree and hardware-cut congestion.
+
+The supplied copies may be arbitrary physical fermionic states. Each shot starts with fresh local vacuum workspace and measures occupations at the end. Adaptive choices between copies are allowed in the lower bound. The result assumes ideal parity-preserving Gaussian operations, including pairing.
+
+## Science
+
+- [Scientific map](science/README.md): read the construction and converse in order.
+- [Model](science/model.md): define Majorana bilinears, target degree, link congestion, width, depth and precision.
+- [Protocol](science/protocol.md): compile a path parity, color intervals, sample a circuit and estimate means.
+- [Converse](science/converse.md): derive the row and cut budgets of a Gaussian effect and the adaptive testing reduction.
+- [Robustness](science/robustness.md): convert a terminal sign error rate into signal attenuation.
+- [Related work](references/RELATED_WORK.md): locate the inherited ingredients and compare measurement models.
+
+## Study and reproduce
+
+- [Learning guide](learning/README.md): follow the source-to-project route.
+- [Milestones](learning/MILESTONES.md): find the 30 project-defined questions and their dependencies.
+- [Verification](verification/README.md): run the exact finite parity and scheduling checks.
