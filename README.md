@@ -1,0 +1,59 @@
+# Fermionic Correlation Readout
+
+How many copies of an unknown fermionic state does a local Gaussian circuit need to estimate a requested set of two-point correlations?
+
+On a line, the answer depends on how many requested correlations touch one Majorana and how many cross one link. Neighboring vacuum modes can supply Bell pairs that let a terminal occupation measurement read a distant correlation. A cut bound limits how many such correlations the same copy can reveal.
+
+## Main results
+
+Let $`\Delta`$ be the largest number of requested pairs incident on a single Majorana and $`F`$ the largest number whose paths cross any link. Allow up to $`w`$ Gaussian gates across a link per layer and $`D`$ layers of link gates. For additive error $`\varepsilon`$, the one-copy-at-a-time resource law, up to logarithmic factors, is
+
+```math
+T = \widetilde{\Theta}\!\left(
+\frac{\max\{\Delta,F/(wD)\}}{\varepsilon^2}
+\right).
+```
+
+| Requested correlations | Copies up to logarithmic factors |
+| --- | --- |
+| All pairs within distance $`R`$ | $`\Theta(R^2/[\min(R,wD)\,\varepsilon^2])`$ |
+| A single distant pair with one link gate per layer | $`\Theta(1/\varepsilon^2)`$ |
+| $`m`$ disjoint pairs crossing the same link | $`\Theta(\max\{1,m/(wD)\}/\varepsilon^2)`$ |
+
+The [converse](science/converse.md) allows arbitrary pure vacuum workspace, adaptive choices between independent copies, and classical processing of the entire terminal occupation record. The upper bound uses parity-preserving Gaussian gates with pairing, terminal occupations and local vacuum modes.
+
+## Run the readout
+
+1. **Schedule the requested pairs.** Color their intervals along the line so that paths of the same color use disjoint sites. Sample color classes, then drop any pairs that share a data Majorana. The [sampling rule](science/protocol.md) bounds each pair’s probability of surviving.
+2. **Prepare and measure.** For each selected link, prepare an even two-mode Bell pair from vacuum. At each site, a Gaussian rotation maps the requested commuting local Majorana parities onto occupations. Measure occupations once at the end.
+3. **Estimate the correlations.** Multiply the signed local readouts along each retained path. Average the resulting scores with inverse inclusion weights to estimate each requested correlation.
+
+The circuit uses $`O(s)`$ local vacuum modes per site and $`O(ns)`$ two-mode gates per copy when it selects $`s`$ color classes on an $`n`$-site line. The link-pair preparation takes $`O(\lceil s/w\rceil)`$ layers, followed by a constant number of on-site layers. Each run consumes one prepared input copy. The method accepts any physical fermionic input state, including states outside the Gaussian family.
+
+## Read the science
+
+| Question | Source |
+| --- | --- |
+| What do the circuit and copy bounds assume? | [Model](science/model.md) |
+| Why does multiplying local outcomes measure one distant observable? | [Construction](science/protocol.md) |
+| How do covariance and a hardware cut constrain every allowed readout? | [Converse](science/converse.md) |
+| How do raw readout flips affect long paths? | [Readout noise](science/robustness.md) |
+| What do existing fermionic shadows and Gaussian swapping supply? | [Related work](references/RELATED_WORK.md) |
+
+With no auxiliary modes, a depth-$`D`$ Gaussian readout is blind to an isolated bilinear beyond distance $`2D`$, even if the reader keeps every occupation. The ancillary construction avoids that restriction in the ideal model. Independent occupation-report errors attenuate a long path’s signal, as quantified in the [readout-noise account](science/robustness.md).
+
+## Learn and reproduce
+
+Start with the [learning route](learning/README.md) and its [30 milestones](learning/MILESTONES.md). The [reader guide](llms.txt) locates exact arguments and checks.
+
+Run the finite checks with Python 3:
+
+```bash
+python3 verification/run_all.py
+```
+
+The [verification guide](verification/README.md) explains the checked examples and their scope.
+
+## Purpose and contact
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
