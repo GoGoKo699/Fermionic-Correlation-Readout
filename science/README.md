@@ -5,6 +5,7 @@ The task is to estimate a supplied set of Majorana bilinears from independent co
 - [Model and copy complexity](model.md) states the circuit model, charged resources, and banded covariance corollary.
 - [Measurement protocol](protocol.md) gives the signed measurement circuit, target schedule, and estimator.
 - [Copy lower bound](converse.md) proves the degree and cut bounds for adaptive choices of single-copy measurement circuits.
+- [Signed matching fidelity](dimer-fidelity.md) uses one Gaussian link layer to estimate the overlap with a known Majorana matching under ideal readout.
 - [Visibility and readout errors](robustness.md) gives the ancilla-free obstruction and the effect of terminal readout errors.
 
 ## Related results

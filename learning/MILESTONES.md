@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones give a common route from the algebra of a single fermionic mode to the full circuit and copy tradeoff. Twelve background milestones connect the input model, Gaussian operations and measurement statistics. Eighteen research milestones follow the exact path measurement, scheduling, lower bound and the implications for different target families. The [Bravyi bridge](BRAVYI_BRIDGE.md) identifies the relevant sections of the single educational anchor.
+The 30 milestones give a common route from the algebra of a single fermionic mode to the full circuit and copy tradeoff. Twelve background milestones connect the input model, Gaussian operations and measurement statistics. Eighteen research milestones follow the exact path measurement, scheduling, lower bound and the implications for different target families. The [Watrous bridge](WATROUS_BRIDGE.md) identifies the educational anchor. The [Bravyi supplement](BRAVYI_BRIDGE.md) supplies the Gaussian algebra.
 
 | Phase | Milestones | Focus |
 |---|---|---|
@@ -9,7 +9,7 @@ The 30 milestones give a common route from the algebra of a single fermionic mod
 | Background and preliminaries | [M10](#m10-cuts-and-cross-link-gates)–[M12](#m12-the-complete-resource-model) | Geometry, repeatability and the measurement model |
 | Research and innovation | [M13](#m13-two-link-parity-transport)–[M19](#m19-the-simultaneous-estimator) | Exact path readout, parallel routing and estimation |
 | Research and innovation | [M20](#m20-mapping-an-outcome-back-to-the-input)–[M26](#m26-the-link-and-endpoint-copy-law) | Outcome covariance, resource-dependent converses and the copy law |
-| Research and innovation | [M27](#m27-all-correlations-within-a-radius)–[M30](#m30-the-complete-scientific-story) | Radius, visibility, robustness and interpretation |
+| Research and innovation | [M27](#m27-all-correlations-within-a-radius)–[M30](#m30-the-complete-scientific-story) | Radius, visibility, robustness and matching fidelity |
 
 ## Phase I — Background and preliminaries
 
@@ -365,12 +365,12 @@ The 30 milestones give a common route from the algebra of a single fermionic mod
 
 ### M30 The complete scientific story
 
-**Central question.** When should a processor trade extra link modes for more information per copy?
+**Central question.** Why can estimating the overlap with a heavily congested matching require fewer copies than estimating all its individual generator means?
 
-**Understanding target.** Explain a single requested path from vacuum preparation to its classical contribution. Then predict the copy cost of a sparse matching with heavy cut congestion and of dense targets sharing an endpoint, and identify the ideal-readout assumption.
+**Understanding target.** Expand the signed matching projector into products of generators. For one sampled product, derive the sign from reordering its Majoranas and prove that pairing consecutive ones gives at most one path per link. Explain the two on-site layers at a site shared by two paths, and identify where ideal occupation readout enters the bounded score.
 
 **Prerequisites.** [M12](#m12-the-complete-resource-model), [M16](#m16-parallel-link-rails), [M26](#m26-the-link-and-endpoint-copy-law), [M27](#m27-all-correlations-within-a-radius), [M28](#m28-the-unassisted-visibility-boundary), [M29](#m29-readout-error-on-a-long-path).
 
-**Conceptual connection.** Following both the measurement and the converse makes it possible to decide which resource to change for a new target family.
+**Conceptual connection.** The simultaneous copy law charges each original bilinear as a separate target. A fidelity shot only needs the full product. This freedom to pair the support also appears in the sister project’s terminal readout of magic-axis products.
 
-**Canonical sources.** [Scientific overview](../science/README.md).
+**Canonical sources.** [Signed matching fidelity](../science/dimer-fidelity.md), [Copy lower bound](../science/converse.md), [Watrous bridge](WATROUS_BRIDGE.md).
