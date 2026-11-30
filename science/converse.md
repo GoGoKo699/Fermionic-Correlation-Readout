@@ -41,7 +41,7 @@ d_{\rm bin}(\delta\|1-\delta)
 \ge c\log(1/\delta)
 ```
 
-for an absolute constant $`c>0`$ and $`0<\delta\le1/4`$.
+for an absolute constant $`c>0`$ and $`0\lt \delta\le1/4`$.
 
 For a given circuit the shot probabilities obey $`p_j(z)=p_0(z)(1+a\,r_j(z))`$ where $`r_j(z)=\mathrm{tr}(\sigma_zP_j)`$. They are positive on the baseline support; the baseline mean of $`r_j`$ is zero by POVM normalization. The inequality $`-\log(1+x)\le -x+x^2`$ for $`|x|\le1/2`$ gives
 

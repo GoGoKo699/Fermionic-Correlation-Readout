@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      CAPTURE_REVISION: 8e40c8023bcb683ac1071400c3beae1faf73680a
+      CAPTURE_REVISION: 8e7e859faeaf4ba8ddd6d55af4c5f9f306eb0939
     steps:
       - name: Check out the validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -57,7 +57,7 @@ jobs:
             --repository "$GITHUB_REPOSITORY"
             --revision "$CAPTURE_REVISION")
           prior=""
-          for attempt in 1 2 3 4 5; do
+          for attempt in $(seq 1 12); do
             output="$RUNNER_TEMP/hosted-math-$attempt"
             if [ -n "$prior" ]; then
               if "${capture[@]}" --output "$output" --resume-from "$prior"; then exit 0; fi
