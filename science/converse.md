@@ -8,7 +8,7 @@ Fix a circuit and retain its full occupation string. If the initialized ancillas
 
 A nonzero effect normalized by its trace is a pure fermionic Gaussian state $`\sigma_z`$. This follows from closure of Gaussian states under occupation projections and reduction to the unprojected modes. The full outcome has this form even when the protocol later discards some bits or applies nonlinear processing. [Bravyi, Lagrangian representation for fermionic linear optics](https://arxiv.org/abs/quant-ph/0404180).
 
-Write $`\Gamma_{ab}(\sigma)=\operatorname{tr}(\sigma i\gamma_a\gamma_b)`$ for $`a\ne b`$, with zero diagonal. The real antisymmetric covariance matrix has operator norm at most one for every state. For orthogonal real unit vectors $`u,v`$, the linear Majoranas $`\gamma(u),\gamma(v)`$ anticommute and square to identity, so $`|u^\top\Gamma v|\le1`$. Antisymmetry gives the norm bound since the maximizing left and right directions can be chosen orthogonal. It follows that, for the $`\Delta`$ targets incident on a particular maximum-degree Majorana, the sum of squared responses in each outcome is at most one.
+Write $`\Gamma_{ab}(\sigma)=\mathrm{tr}(\sigma i\gamma_a\gamma_b)`$ for $`a\ne b`$, with zero diagonal. The real antisymmetric covariance matrix has operator norm at most one for every state. For orthogonal real unit vectors $`u,v`$, the linear Majoranas $`\gamma(u),\gamma(v)`$ anticommute and square to identity, so $`|u^\top\Gamma v|\le1`$. Antisymmetry gives the norm bound since the maximizing left and right directions can be chosen orthogonal. It follows that, for the $`\Delta`$ targets incident on a particular maximum-degree Majorana, the sum of squared responses in each outcome is at most one.
 
 ## Bound across a hardware cut
 
@@ -33,7 +33,7 @@ Use the baseline $`\rho_0=I/2^n`$ and one alternative per tested target,
 \rho_j=\frac{I+aP_j}{2^n},\qquad a=3\epsilon\le\frac12.
 ```
 
-These are parity-preserving density operators. They are also mixed Gaussian states, since the alternative is proportional to $`\exp(\operatorname{arctanh}(a)P_j)`$. Under the alternative, the expectation of target $`j`$ is $`3\epsilon`$, compared to zero under the baseline. A successful estimator yields a test using threshold $`3\epsilon/2`$ with error at most $`\delta`$ in either model. By data processing, the KL divergence of the baseline transcript distribution relative to the alternative is at least
+These are parity-preserving density operators. They are also mixed Gaussian states, since the alternative is proportional to $`\exp(\mathrm{arctanh}(a)P_j)`$. Under the alternative, the expectation of target $`j`$ is $`3\epsilon`$, compared to zero under the baseline. A successful estimator yields a test using threshold $`3\epsilon/2`$ with error at most $`\delta`$ in either model. By data processing, the KL divergence of the baseline transcript distribution relative to the alternative is at least
 
 ```math
 d_{\rm bin}(\delta\|1-\delta)
@@ -43,7 +43,7 @@ d_{\rm bin}(\delta\|1-\delta)
 
 for an absolute constant $`c>0`$ and $`0<\delta\le1/4`$.
 
-For a given circuit the shot probabilities obey $`p_j(z)=p_0(z)(1+a\,r_j(z))`$ where $`r_j(z)=\operatorname{tr}(\sigma_zP_j)`$. They are positive on the baseline support; the baseline mean of $`r_j`$ is zero by POVM normalization. The inequality $`-\log(1+x)\le -x+x^2`$ for $`|x|\le1/2`$ gives
+For a given circuit the shot probabilities obey $`p_j(z)=p_0(z)(1+a\,r_j(z))`$ where $`r_j(z)=\mathrm{tr}(\sigma_zP_j)`$. They are positive on the baseline support; the baseline mean of $`r_j`$ is zero by POVM normalization. The inequality $`-\log(1+x)\le -x+x^2`$ for $`|x|\le1/2`$ gives
 
 ```math
 D_{\rm KL}(p_0\|p_j)\le a^2\sum_z p_0(z)r_j(z)^2.
