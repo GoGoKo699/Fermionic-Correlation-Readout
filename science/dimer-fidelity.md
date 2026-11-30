@@ -16,7 +16,7 @@ Choose a subset $`S\subseteq E`$ by including each generator independently with 
 
 ```math
 \prod_{e\in S}G_e=\sigma_S\prod_{r=1}^{k}i\gamma_{v_{2r-1}}\gamma_{v_{2r}},
-\qquad \sigma_S=\operatorname{sgn}(\pi)\prod_{e\in S}s_e.
+\qquad \sigma_S=\mathrm{sgn}(\pi)\prod_{e\in S}s_e.
 ```
 
 Both products carry the same phase $`i^k`$. Exchanging two distinct Majoranas introduces a minus sign, giving the permutation sign. Exchanging whole pairs is even, so $`\sigma_S`$ is independent of the order used to list the original pairs. The right-hand pairing always joins consecutive selected Majoranas. Since a hardware cut separates a prefix of Majorana order from its suffix, at most one of these new pairs crosses any link.
