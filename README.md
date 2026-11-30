@@ -22,6 +22,12 @@ T = \widetilde{\Theta}\!\left(
 
 The [converse](science/converse.md) allows arbitrary pure vacuum workspace, adaptive choices between independent copies, and classical processing of the entire terminal occupation record. The upper bound uses parity-preserving Gaussian gates with pairing, terminal occupations and local vacuum modes.
 
+## Fidelity to a signed Majorana matching
+
+To estimate the overlap with a known signed matching of Majorana dimers, sample one product of its generators and pair its support in physical order. Every link then carries at most one Bell pair, even for target matchings with many crossings. The [fidelity protocol](science/dimer-fidelity.md) uses one Gaussian link layer and terminal occupation readout, with a copy count independent of system size at fixed accuracy and confidence under ideal readout.
+
+[Quantum-Magic-Batch-Fidelity](https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity) uses ordered pairing for products of magic axes. The two projects exchange that sampling idea and the Bell-path construction for line hardware.
+
 ## Run the readout
 
 1. **Schedule the requested pairs.** Color their intervals along the line so that paths of the same color use disjoint sites. Sample color classes, then drop any pairs that share a data Majorana. The [sampling rule](science/protocol.md) bounds each pair’s probability of surviving.
@@ -37,6 +43,7 @@ The circuit uses $`O(s)`$ local vacuum modes per site and $`O(ns)`$ two-mode gat
 | What do the circuit and copy bounds assume? | [Model](science/model.md) |
 | Why does multiplying local outcomes measure one distant observable? | [Construction](science/protocol.md) |
 | How do covariance and a hardware cut constrain every allowed readout? | [Converse](science/converse.md) |
+| How can a congested dimer target have a shallow fidelity measurement? | [Signed matching fidelity](science/dimer-fidelity.md) |
 | How do raw readout flips affect long paths? | [Readout noise](science/robustness.md) |
 | What do existing fermionic shadows and Gaussian swapping supply? | [Related work](references/RELATED_WORK.md) |
 

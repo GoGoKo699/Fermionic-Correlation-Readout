@@ -1,6 +1,6 @@
 # From Bravyi to local fermionic correlation readout
 
-The educational anchor is Sergey Bravyi, *Lagrangian representation for fermionic linear optics*, arXiv:quant-ph/0404180v2, 20 September 2004. It gives the Gaussian algebra used to compile the circuit and analyze the measurement effects. This guide develops how that algebra leads to exact path readout and to the copy bound for a line. The [30-milestone map](MILESTONES.md) connects each step to its place in the argument.
+This technical supplement to the [Watrous bridge](WATROUS_BRIDGE.md) uses Sergey Bravyi, *Lagrangian representation for fermionic linear optics*, arXiv:quant-ph/0404180v2, 20 September 2004. It gives the Gaussian algebra used to compile the circuit and analyze the measurement effects. This guide develops how that algebra leads to exact path readout and to the copy bound for a line. The [30-milestone map](MILESTONES.md) connects each step to its place in the argument.
 
 ## Targeted reading
 

@@ -2,7 +2,7 @@
 
 > Local active-Gaussian circuits for estimating a target list of Majorana bilinears on a line, with a copy tradeoff controlled by maximum target degree and hardware-cut congestion.
 
-The supplied copies may be arbitrary physical fermionic states. Each shot starts with fresh local vacuum workspace and measures occupations at the end. Adaptive choices between copies are allowed in the lower bound. The result assumes ideal parity-preserving Gaussian operations, including pairing.
+The supplied copies may be arbitrary physical fermionic states. Each shot starts with fresh local vacuum workspace and measures occupations at the end. Adaptive choices between copies are allowed in the lower bound. The results assume ideal parity-preserving Gaussian operations, including pairing. A separate protocol estimates the overlap with a known signed Majorana matching using one Gaussian link layer and ideal terminal occupations.
 
 ## Science
 
@@ -10,11 +10,13 @@ The supplied copies may be arbitrary physical fermionic states. Each shot starts
 - [Model](science/model.md): define Majorana bilinears, target degree, link congestion, width, depth and precision.
 - [Protocol](science/protocol.md): compile a path parity, color intervals, sample a circuit and estimate means.
 - [Converse](science/converse.md): derive the row and cut budgets of a Gaussian effect and the adaptive testing reduction.
+- [Signed matching fidelity](science/dimer-fidelity.md): estimate one overlap by rematching the support of each sampled generator product.
 - [Robustness](science/robustness.md): convert a terminal sign error rate into signal attenuation.
 - [Related work](references/RELATED_WORK.md): locate the inherited ingredients and compare measurement models.
 
 ## Study and reproduce
 
 - [Learning guide](learning/README.md): follow the source-to-project route.
+- [Watrous bridge](learning/WATROUS_BRIDGE.md): connect POVMs, pure-state fidelity and Bell measurements to the two readout tasks.
 - [Milestones](learning/MILESTONES.md): find the 30 project-defined questions and their dependencies.
 - [Verification](verification/README.md): run the exact finite parity and scheduling checks.

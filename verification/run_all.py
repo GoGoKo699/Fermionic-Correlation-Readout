@@ -1,4 +1,4 @@
-"""Exact finite checks for the path identity and the random schedule."""
+"""Run the path, scheduling and signed matching fidelity checks."""
 
 from collections import Counter
 from fractions import Fraction
@@ -6,6 +6,7 @@ from itertools import combinations
 from math import comb
 from random import Random
 
+from check_dimer_fidelity import check as check_dimer_fidelity
 from schedule import Schedule, site
 
 
@@ -96,3 +97,4 @@ def check_schedules():
 if __name__ == "__main__":
     check_paths()
     check_schedules()
+    check_dimer_fidelity()
