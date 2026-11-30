@@ -15,7 +15,7 @@ At the sites along the path, read the following on-site bilinears.
 
 ```math
 M_0=i u l_1,\qquad
-M_j=i r_j l_{j+1}\quad (1\le j<m),\qquad
+M_j=i r_j l_{j+1}\quad (1\le j\lt m),\qquad
 M_m=i r_m v.
 ```
 
@@ -33,7 +33,7 @@ A generic site-local compiler can instead extend the desired pairs to a full mat
 
 ## Many targets
 
-Associate to each target its closed site interval. Color the interval family so intervals of the same color are site-disjoint. A greedy sweep by starting site, keeping a color occupied through its last site, attains its maximum overlap $`K`$. For $`F>0`$,
+Associate to each target its closed site interval. Color the interval family so intervals of the same color are site-disjoint. A greedy sweep by starting site, keeping a color occupied through its last site, attains its maximum overlap $`K`$. For $`F\gt 0`$,
 
 ```math
 F\le K\le 2F+1.
