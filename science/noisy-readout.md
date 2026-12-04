@@ -2,7 +2,7 @@
 
 ## The depth and copy law
 
-Let $`P=i\gamma_a\gamma_b`$ be an oriented data bilinear with $`a<b`$. Its endpoint sites are $`R`$ links apart. The goal is to estimate $`\theta=\mathrm{tr}(\rho P)`$ from independent copies of an unknown physical state. Use the [Gaussian circuit model](model.md) with $`D\ge1`$ nearest-neighbor link layers and ideal gates. Each terminal occupation report flips independently with known probability $`0\le p<1/2`$. Define
+Let $`P=i\gamma_a\gamma_b`$ be an oriented data bilinear with $`a\lt b`$. Its endpoint sites are $`R`$ links apart. The goal is to estimate $`\theta=\mathrm{tr}(\rho P)`$ from independent copies of an unknown physical state. Use the [Gaussian circuit model](model.md) with $`D\ge1`$ nearest-neighbor link layers and ideal gates. Each terminal occupation report flips independently with known probability $`0\le p\lt1/2`$. Define
 
 ```math
 \eta=1-2p,\qquad k=\max\{1,\lceil R/(2D)\rceil\},\qquad t=\eta^k.
@@ -16,7 +16,7 @@ In particular, for $`0<\varepsilon\le1/6`$ and $`0<\delta\le1/4`$, the optimal c
 \Theta\!\left(\frac{\log(1/\delta)}{\varepsilon^2\eta^{2k}}\right).
 ```
 
-A single link layer gives a constant copy bound at ideal readout. At any fixed $`0<p<1/2`$, keeping the copy bound constant as $`R`$ grows requires link depth linear in $`R`$. For $`D=0`$, an on-site pair still uses one noisy occupation, while an off-site pair admits no information about $`\theta`$ in the worst case. At $`p=1/2`$, every complete reported word is independent of the state. The theorem concerns a single target, with independent report errors and ideal Gaussian gates. [The simultaneous-target law](model.md) assumes ideal occupation readout.
+A single link layer gives a constant copy bound at ideal readout. At any fixed $`0\lt p\lt1/2`$, keeping the copy bound constant as $`R`$ grows requires link depth linear in $`R`$. For $`D=0`$, an on-site pair still uses one noisy occupation, while an off-site pair admits no information about $`\theta`$ in the worst case. At $`p=1/2`$, every complete reported word is independent of the state. The theorem concerns a single target, with independent report errors and ideal Gaussian gates. [The simultaneous-target law](model.md) assumes ideal occupation readout.
 
 ## Route the measured Majoranas
 
@@ -29,7 +29,11 @@ If $`R>2D`$, move each endpoint mode inward by $`D`$ links. Divide the remaining
 After routing, the transported Bell pairs connect consecutive stations. Write $`u,v`$ for the transported target Majoranas. In segment $`j`$, let $`l_j,r_j`$ be the first Majorana of the left mode and the second of the right mode. The transported Bell state has known eigenvalue $`-1`$ for $`K_j=i l_j r_j`$. The measured bilinears in station order are
 
 ```math
-M_0=i u l_1,\qquad M_j=i r_j l_{j+1}\quad(1\le j<k-1),\qquad M_{k-1}=i r_{k-1}v.
+\begin{aligned}
+M_0&=i u l_1,\\
+M_j&=i r_j l_{j+1}\quad(1\le j\lt k-1),\\
+M_{k-1}&=i r_{k-1}v.
+\end{aligned}
 ```
 
 Choose one disjoint output occupation per station. The local signed Majorana rotation and any compiler sign are the same as in the [one-path construction](protocol.md#one-target). The ordered products obey
@@ -52,7 +56,7 @@ Order the data indices before the ancillary indices for the following block calc
 \Gamma_0=\begin{pmatrix}A&B\\-B^{\mathsf T}&C\end{pmatrix},\qquad J^2=-I,
 ```
 
-where $`J`$ is the on-site block-diagonal covariance of the known auxiliary vacuum. For $`0<p<1/2`$ the full operator is positive definite and its compression to that vacuum is nonzero. The normalized data effect has covariance
+where $`J`$ is the on-site block-diagonal covariance of the known auxiliary vacuum. For $`0\lt p\lt1/2`$ the full operator is positive definite and its compression to that vacuum is nonzero. The normalized data effect has covariance
 
 ```math
 S(\eta)=\eta A+\eta^2 B(\eta C+J)^{-1}B^{\mathsf T}.
