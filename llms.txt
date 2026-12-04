@@ -11,7 +11,8 @@ The supplied copies may be arbitrary physical fermionic states. Each shot starts
 - [Protocol](science/protocol.md): compile a path parity, color intervals, sample a circuit and estimate means.
 - [Converse](science/converse.md): derive the row and cut budgets of a Gaussian effect and the adaptive testing reduction.
 - [Signed matching fidelity](science/dimer-fidelity.md): estimate one overlap by rematching the support of each sampled generator product.
-- [Robustness](science/robustness.md): convert a terminal sign error rate into signal attenuation.
+- [Noisy readout](science/noisy-readout.md): derive the optimal single-pair contrast and exact reduction to one binary observation per copy.
+- [Robustness](science/robustness.md): understand the ancilla-free obstruction and why the original path loses contrast.
 - [Related work](references/RELATED_WORK.md): locate the inherited ingredients and compare measurement models.
 
 ## Study and reproduce

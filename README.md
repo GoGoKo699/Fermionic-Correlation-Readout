@@ -4,7 +4,7 @@ How many copies of an unknown fermionic state does a local Gaussian circuit need
 
 On a line, the answer depends on how many requested correlations touch one Majorana and how many cross one link. Neighboring vacuum modes can supply Bell pairs that let a terminal occupation measurement read a distant correlation. A cut bound limits how many such correlations the same copy can reveal.
 
-## Main results
+## Copy bounds with ideal readout
 
 Let $`\Delta`$ be the largest number of requested pairs incident on a single Majorana and $`F`$ the largest number whose paths cross any link. Allow up to $`w`$ Gaussian gates across a link per layer and $`D`$ layers of link gates. For additive error $`\varepsilon`$, the one-copy-at-a-time resource law, up to logarithmic factors, is
 
@@ -21,6 +21,16 @@ T = \widetilde{\Theta}\!\left(
 | $`m`$ disjoint pairs crossing the same link | $`\Theta(\max\{1,m/(wD)\}/\varepsilon^2)`$ |
 
 The [converse](science/converse.md) allows arbitrary pure vacuum workspace, adaptive choices between independent copies, and classical processing of the entire terminal occupation record. The upper bound uses parity-preserving Gaussian gates with pairing, terminal occupations and local vacuum modes.
+
+## One correlation with noisy readout
+
+For one pair of Majoranas at distance $`R`$, suppose each occupation report flips independently with known probability $`p<1/2`$. With $`D\ge1`$ link layers, the [optimal noisy readout](science/noisy-readout.md) has contrast
+
+```math
+(1-2p)^{\max\{1,\lceil R/(2D)\rceil\}}.
+```
+
+A circuit transports Bell half-modes so it needs only one report per measurement station. Their signed product estimates the target from all shots. Even adaptive circuits that use the full record and arbitrary local vacuum cannot improve the resulting single-target copy law. At fixed nonzero report noise, keeping the copy cost constant requires depth proportional to distance.
 
 ## Fidelity to a signed Majorana matching
 
@@ -44,10 +54,10 @@ The circuit uses $`O(s)`$ local vacuum modes per site and $`O(ns)`$ two-mode gat
 | Why does multiplying local outcomes measure one distant observable? | [Construction](science/protocol.md) |
 | How do covariance and a hardware cut constrain every allowed readout? | [Converse](science/converse.md) |
 | How can a congested dimer target have a shallow fidelity measurement? | [Signed matching fidelity](science/dimer-fidelity.md) |
-| How do raw readout flips affect long paths? | [Readout noise](science/robustness.md) |
+| What is the optimal single-pair readout under independent report flips? | [Noisy readout](science/noisy-readout.md) |
 | What do existing fermionic shadows and Gaussian swapping supply? | [Related work](references/RELATED_WORK.md) |
 
-With no auxiliary modes, a depth-$`D`$ Gaussian readout is blind to an isolated bilinear beyond distance $`2D`$, even if the reader keeps every occupation. The ancillary construction avoids that restriction in the ideal model. Independent occupation-report errors attenuate a long path’s signal, as quantified in the [readout-noise account](science/robustness.md).
+With no auxiliary modes, a depth-$`D`$ Gaussian readout is blind to an isolated bilinear beyond distance $`2D`$, even if the reader keeps every occupation. The ancillary construction avoids that restriction in the ideal model. The [visibility account](science/robustness.md) explains the limit without auxiliary modes and the contrast of the original one-layer Bell path.
 
 ## Learn and reproduce
 

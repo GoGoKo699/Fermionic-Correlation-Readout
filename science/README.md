@@ -6,7 +6,8 @@ The task is to estimate a supplied set of Majorana bilinears from independent co
 - [Measurement protocol](protocol.md) gives the signed measurement circuit, target schedule, and estimator.
 - [Copy lower bound](converse.md) proves the degree and cut bounds for adaptive choices of single-copy measurement circuits.
 - [Signed matching fidelity](dimer-fidelity.md) uses one Gaussian link layer to estimate the overlap with a known Majorana matching under ideal readout.
-- [Visibility and readout errors](robustness.md) gives the ancilla-free obstruction and the effect of terminal readout errors.
+- [Optimal noisy readout](noisy-readout.md) proves the single-target depth and copy law with independent report flips.
+- [Visibility and readout errors](robustness.md) gives the ancilla-free obstruction and the attenuation of the original Bell path.
 
 ## Related results
 

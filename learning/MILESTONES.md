@@ -353,15 +353,15 @@ The 30 milestones give a common route from the algebra of a single fermionic mod
 
 ### M29 Readout error on a long path
 
-**Central question.** What does independent bit error do to the signed estimator?
+**Central question.** How many noisy reports are necessary to read an isolated bilinear at fixed link depth?
 
-**Understanding target.** Multiply the expected signs of independent reporting errors to compute the signal attenuation. Relate inversion of that attenuation to increased variance.
+**Understanding target.** Multiply the expected error signs in the routed circuit. For a separation of seven links and depth two, identify two stations and show why the score has contrast $`(1-2p)^2`$. Then use the bandwidth of the pulled-back Gaussian covariance to identify the first possible power of $`1-2p`$ in the response. Explain how the outcome-by-outcome bound produces a classical simulation from one biased sign.
 
-**Prerequisites.** [M13](#m13-two-link-parity-transport), [M14](#m14-exact-marginals-along-a-path), [M19](#m19-the-simultaneous-estimator).
+**Prerequisites.** [M13](#m13-two-link-parity-transport), [M14](#m14-exact-marginals-along-a-path), [M20](#m20-mapping-an-outcome-back-to-the-input), [M25](#m25-adaptation-and-transcript-distance).
 
-**Conceptual connection.** The ideal copy bound should be interpreted together with this concrete sensitivity to noisy terminal reports.
+**Conceptual connection.** The light cones set the first order at which a distant pair can affect the noisy record. Mode transport attains that response bound with a station parity.
 
-**Canonical sources.** [Readout robustness](../science/robustness.md).
+**Canonical sources.** [Optimal noisy readout](../science/noisy-readout.md), [Bravyi supplement](BRAVYI_BRIDGE.md).
 
 ### M30 The complete scientific story
 
