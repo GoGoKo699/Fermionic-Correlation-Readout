@@ -19,6 +19,10 @@ Let $`E_z`$ be the effect of a complete terminal occupation record, and assign i
 
 The [one-path calculation](../science/protocol.md#one-target) identifies the operator on the right with $`i\gamma_a\gamma_b`$. It uses the prescribed signs of the Gaussian Bell links. At the same time, the [copy converse](../science/converse.md) tracks the entire family of occupation effects through the circuit. Their Gaussian covariances quantify how much of a list of bilinears a single shot reveals.
 
+## From a full noisy record to one sign
+
+In [optimal noisy readout](../science/noisy-readout.md), the full terminal word still indexes one probability per measurement effect. On inputs $`\rho_\theta=(I+\theta P)/2^n`$, each probability is affine in $`\theta`$. The covariance proof bounds each slope relative to its baseline probability. Use those normalized slopes to construct a stochastic postprocessing rule from one biased binary sign to the full word. Check that the rule is independent of $`\theta`$ and remains valid when the circuit is chosen from the previous words.
+
 ## From a signed matching to a fidelity
 
 For the projector $`\Pi_E=\prod_{e\in E}(I+G_e)/2`$, select a random subset of the matching and estimate its product. That product has the same Majorana support after re-pairing the selected indices in order. Exchanging the indices contributes a known sign. For example, on a line with at least four modes, compare the product of the pairs $`(1,5),(3,7)`$ with the product of $`(1,3),(5,7)`$. There is one transposition, so the second product with a minus sign estimates the first. The original pairs both cross the link after site two. The new pairs use separate links.

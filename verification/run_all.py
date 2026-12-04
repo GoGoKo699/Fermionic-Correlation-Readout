@@ -1,4 +1,4 @@
-"""Run the path, scheduling and signed matching fidelity checks."""
+"""Run the path, scheduling, fidelity and noisy-readout checks."""
 
 from collections import Counter
 from fractions import Fraction
@@ -7,6 +7,7 @@ from math import comb
 from random import Random
 
 from check_dimer_fidelity import check as check_dimer_fidelity
+from check_noisy_readout import check as check_noisy_readout
 from schedule import Schedule, site
 
 
@@ -98,3 +99,4 @@ if __name__ == "__main__":
     check_paths()
     check_schedules()
     check_dimer_fidelity()
+    check_noisy_readout(multiply, product)
