@@ -29,3 +29,7 @@ The [fidelity checker](check_dimer_fidelity.py) enumerates all perfect matchings
 [The noisy-readout check](check_noisy_readout.py) tracks mode transport and local occupation signs for both endpoint Majoranas. It checks simultaneous port use, link budgets and the exact product identity. Small rational covariance chains check the vacuum conditioning contrast, and explicit stochastic kernels verify the binary simulation. The [proof](../science/noisy-readout.md) establishes the upper and lower bounds for the full model.
 
 [Reference scheduling code](schedule.py) uses zero-based Majorana indices and exposes the draw, retained targets and exact inclusion probability. Use the [protocol](../science/protocol.md) to convert each retained target into local parity measurements and signed postprocessing. The [converse](../science/converse.md) proves the copy lower bound separately.
+
+## Many correlations with noisy reports
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
