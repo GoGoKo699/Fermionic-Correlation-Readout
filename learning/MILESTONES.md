@@ -374,3 +374,9 @@ The 30 milestones give a common route from the algebra of a single fermionic mod
 **Conceptual connection.** The simultaneous copy law charges each original bilinear as a separate target. A fidelity shot only needs the full product. This freedom to pair the support also appears in the sister project’s terminal readout of magic-axis products.
 
 **Canonical sources.** [Signed matching fidelity](../science/dimer-fidelity.md), [Copy lower bound](../science/converse.md), [Watrous bridge](WATROUS_BRIDGE.md).
+
+## Apply the final milestone
+
+**Why stagger the transfers?** At D=2 and w=1, two long paths can use the same link in a shot. Give them offsets 0 and 2 modulo 4. The first uses link 0 in layer one and the second uses it in layer two. Offsets 0 and 1 would both need that link in layer one. The alternating offsets preserve congestion and avoid accumulating extra noisy reports along a path.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)

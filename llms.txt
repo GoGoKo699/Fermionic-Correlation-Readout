@@ -21,3 +21,10 @@ The supplied copies may be arbitrary physical fermionic states. Each shot starts
 - [Watrous bridge](learning/WATROUS_BRIDGE.md): connect POVMs, pure-state fidelity and Bell measurements to the two readout tasks.
 - [Milestones](learning/MILESTONES.md): find the 30 project-defined questions and their dependencies.
 - [Verification](verification/README.md): run the exact finite parity and scheduling checks.
+
+## Many correlations with noisy reports
+
+The [weighted copy bounds](science/extension.md) cover any requested set with independent occupation-report errors at a fixed known rate p below one half. For each pair at distance R, charge (1−2p)^(−2k) at its two Majoranas and every link it crosses, with k = max{1, ⌈R/(2D)⌉}. Replacing the ideal loads by these weighted sums gives the optimal copy count up to logarithmic factors. A schedule of staggered transfers achieves it with at most one extra noisy report per pair.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

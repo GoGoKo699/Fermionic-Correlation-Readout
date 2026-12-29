@@ -118,3 +118,7 @@ K(y\mid b)=q_0(y)(1+b r_y/t).
 The inequality for $`r_y`$ gives nonnegativity, and the zero baseline mean gives normalization. Averaging over the supplied sign reproduces $`q_\theta(y)`$. This rule is independent of $`\theta`$. For an adaptive protocol, feed independent signs through this rule sequentially, choosing its circuit-specific kernel from the simulated previous record. This simulates the entire protocol for the states $`\rho_\theta`$. Hence the worst-case risk for any loss on $`\theta`$ over all input states is at least the optimal risk of the binary experiment. The routed circuit attains the binary experiment for arbitrary inputs, proving equality at every copy count. The case $`t=0`$ gives no information on the same state family.
 
 For the lower sample bound take $`\theta=0`$ and $`\theta=3\varepsilon`$. An estimator with the stated guarantee distinguishes them by thresholding at $`3\varepsilon/2`$. For one sign the KL divergence from the first law to the second is at most $`9\varepsilon^2t^2`$, by $`-\log(1+x)\le -x+x^2`$ for $`|x|\le1/2`$. Binary data processing for the test requires total divergence at least a constant times $`\log(1/\delta)`$. The independent-sign reduction applies this bound also to protocols using the full adaptive record.
+
+## Simultaneous measurements
+
+The [weighted load theorem](extension.md) uses the analytic response above as a vector across the target set. This bounds the information available at shared endpoints and across a hardware cut in the presence of independent report errors.
