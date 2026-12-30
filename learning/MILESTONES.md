@@ -365,6 +365,8 @@ The 30 milestones give a common route from the algebra of a single fermionic mod
 
 ### M30 The complete scientific story
 
+**Application.** Rotate the even sector of each local mode pair. Compute the product score and explain how it evades the obstruction for bilinears. [Check the argument](../science/local-pairing.md).
+
 **Central question.** Why can estimating the overlap with a heavily congested matching require fewer copies than estimating all its individual generator means?
 
 **Understanding target.** Expand the signed matching projector into products of generators. For one sampled product, derive the sign from reordering its Majoranas and prove that pairing consecutive ones gives at most one path per link. Explain the two on-site layers at a site shared by two paths, and identify where ideal occupation readout enters the bounded score.

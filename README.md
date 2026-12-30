@@ -77,6 +77,12 @@ python3 verification/run_all.py
 
 The [verification guide](verification/README.md) explains the checked examples and their scope.
 
+## Local pairing as a phase receiver
+
+Two separated Gaussian receivers with a common pairing phase recover a positive fraction of the logarithmic phase information. Each uses only local gates and a terminal occupation measurement.
+
+[Derivation](science/local-pairing.md) · [Fermi-Sea-Phase-Readout](https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
