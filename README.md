@@ -4,6 +4,10 @@ How many copies of an unknown fermionic state does a local Gaussian circuit need
 
 On a line, the answer depends on how many requested correlations touch one Majorana and how many cross one link. Neighboring vacuum modes can supply Bell pairs that let a terminal occupation measurement read a distant correlation. A cut bound limits how many such correlations the same copy can reveal.
 
+## [Saving modes or measuring across a cut](science/crossing-visibility.md)
+
+With g early crossing gates and q modes retained per lab, the best uniform visibility for a later crossing question has order min{1, (√g + q)/n}. The [joint analysis](science/crossing-visibility.md) connects this model with [Majorana-Readout-Compression](https://github.com/GoGoKo699/Majorana-Readout-Compression).
+
 ## Many correlations with noisy reports
 
 The [weighted copy bounds](science/extension.md) cover any requested set with independent occupation-report errors at a fixed known rate p below one half. For each pair at distance R, charge (1−2p)^(−2k) at its two Majoranas and every link it crosses, with k = max{1, ⌈R/(2D)⌉}. Replacing the ideal loads by these weighted sums gives the optimal copy count up to logarithmic factors. A schedule of staggered transfers achieves it with at most one extra noisy report per pair.

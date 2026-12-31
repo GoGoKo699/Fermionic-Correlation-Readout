@@ -382,3 +382,7 @@ The 30 milestones give a common route from the algebra of a single fermionic mod
 **Why stagger the transfers?** At D=2 and w=1, two long paths can use the same link in a shot. Give them offsets 0 and 2 modulo 4. The first uses link 0 in layer one and the second uses it in layer two. Offsets 0 and 1 would both need that link in layer one. The alternating offsets preserve congestion and avoid accumulating extra noisy reports along a path.
 
 [Full derivation](../science/extension.md) · [Overview](../README.md)
+
+## Applying the final milestone to [saving modes or measuring across a cut](../science/crossing-visibility.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) (Cambridge, 2018) for the operational meaning of trace distance and fidelity. Refine an occupation record just for the scalar covariance bound. Check why refining it in the joint decoder could lose information. Compare your calculation with the [finite check](../verification/check_crossing_visibility.py).
